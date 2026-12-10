@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "fair-mint-receipt"
-abstract: "Score and disclose fixed supply, authority revocation, allocation, and launch settings."
+abstract: "Static browser tool that turns key: value lines about a token (name, symbol, supply, decimals) into a SHA-256 hashed JSON record with a byte meter against Solana's 4,096-byte v1 limit. It does not score a launch or read a mint; fields are self-reported."
 repository-code: "https://github.com/nirholas/fair-mint-receipt"
-url: "https://three.ws"
+url: "https://nirholas.github.io/fair-mint-receipt/"
 authors:
   - name: three.ws
     website: "https://three.ws"

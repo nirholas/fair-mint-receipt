@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Score and disclose fixed supply, authority revocation, allocation, and launch settings.
+Turn `key: value` lines about a token (name, symbol, supply, decimals, fixedSupply) into a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not score a launch or verify any field.
 
 ## User flow
 
